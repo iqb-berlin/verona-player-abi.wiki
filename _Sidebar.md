@@ -11,3 +11,5 @@
 * [Schalter zur Navigation](Schalter-zur-Navigation)
 
 ### Antwortdaten
+
+* [Struktur der Antwortdaten](IQB-Standardformat)
