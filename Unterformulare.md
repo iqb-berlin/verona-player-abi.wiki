@@ -11,3 +11,14 @@ Innerhalb des Blocks ist es möglich Ein- und Ausblendungen vorzunehmen (s. u.).
 |  | 3. Text für die Überschrift zu Beginn jeden Blockes (Blocknummer wird jeweils dynamisch dahinter gesetzt)|'Block'|
 |  | 4. Maximalwert für die Anzahl der Blöcke|10|
 | `repeat-end` | *keine* ||
+
+
+#### Beispiel
+```
+rem::Schleife für alle Prüflinge
+repeat-start::examineecount::Wie viele Prüflinge gibt es?::Angaben zu Prüfling::20??Sie können Angaben zu maximal 20 Prüflingen eintragen. Sollten sich im Kurs mehr als 20 Prüflinge befinden, ist eine Auswahl vorzunehmen. Diese Auswahl sollte so erfolgen, dass ein möglichst breites Leistungsspektrum abgebildet wird. Vermieden werden sollte eine selektive Berücksichtigung bzw. Nichtberücksichtigung bestimmter Gruppen (z. B. besonders leistungsschwache oder leistungsstarke Prüflinge, Schülerinnen und Schüler mit nichtdeutscher Herkunftssprache).
+    input-number::task1::1::Teilaufgabe 1::::0::10
+    input-number::task2::1::Teilaufgabe 2::::0::10
+    input-number::task3::1::Teilaufgabe 3::::0::10
+repeat-end
+```
