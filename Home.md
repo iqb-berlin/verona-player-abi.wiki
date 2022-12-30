@@ -6,3 +6,7 @@ Dieser Player ist für Befragungen im Rahmen der Evaluation eines IQB-Projektes 
 Auf diesen Seiten wird die Nutzung des Verona-Players "Abi" beschrieben. Wählen Sie hierzu rechts ein Unterthema.
 
 Kontakt: [iqb-tbadev@hu-berlin.de](mailto:iqb-tbadev@hu-berlin.de)
+
+## Versionen
+
+Die ersten Programmierungen datieren Mitte 2019. [Dan Bărbulescu](https://github.com/dan-barbulescu-dev) entwickelte auf Grundlage von JavaScript (Babel) die ersten Versionen. 2021 erfolgte ein Refacturing als Angular-Anwendung. Mit der Version 4.0 Ende 2022 wurde das bisherige proprietäre Antwortformat auf das IQB-Standardformat umgestellt.
