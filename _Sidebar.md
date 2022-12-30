@@ -12,4 +12,8 @@
 
 ### Antwortdaten
 
-* [Struktur der Antwortdaten](IQB-Standardformat)
+* [Struktur der Antwortdaten](IQB-Standardformat-für-Antworten)
+
+### Praktische Hinweise
+
+* Arbeiten m
