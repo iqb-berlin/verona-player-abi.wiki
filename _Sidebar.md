@@ -1,5 +1,5 @@
-[Einführung](Einführung)
+### [Einführung](Einführung)
 
-Syntax im Detail
+### Syntax im Detail
 
-* [Text/Gestaltung ohne Eingabe](sytax_text)
+* [Text/Gestaltung ohne Eingabe](Text-Gestaltung-ohne-Eingabe)
