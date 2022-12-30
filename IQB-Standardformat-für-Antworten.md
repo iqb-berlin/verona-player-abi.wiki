@@ -26,7 +26,7 @@ Die Antworten des Abi-Players können für den Status folgende Werte enthalten:
 | `VALUE_CHANGED` | Wert geändert | Die Testperson hat eine Antwort gegeben. Auch wenn eine Eingabe später wieder entfernt wird, bleibt dieser Status gesetzt. |
 
 ## value
-Hier ist der Antwortwert gespeichert. Das Datenformat ist beim Abi-Player ausschließlich `string`, auch wenn die Antwort eigentlich numerischer oder logischer Natur ist. Beim Auswerten muss hier also bei Bedarf entsprechend transformiert werden.
+Hier ist der Antwortwert gespeichert. Das Datenformat ist beim Abi-Player ausschließlich `string`, auch wenn die Antwort eigentlich numerischer oder logischer Natur ist. Beim Auswerten muss hier also bei Bedarf entsprechend transformiert werden. Bei der Beschreibung der jeweiligen Elemente finden Sie die möglichen Werte für die Antwort.
 
 ## subform
 Eine wichtige Funktion des Abi-Players ist die Möglichkeit, Unterformulare zu definieren. Wenn eine Antwort aus einem Unterformular gespeichert wird, dann kann man die Zuordnung über diesen Wert erreichen. Das IQB-Standardformat legt nicht fest, wie diese Information strukturiert werden soll. Für den Abi-Player finden Sie [hier](Arbeiten-mit-Unterformularen) Erläuterungen.
