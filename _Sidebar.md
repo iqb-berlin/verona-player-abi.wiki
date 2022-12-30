@@ -8,3 +8,6 @@
 * [Mehrfach-Auswahl in Tabelle (Likert)](Mehrfach-Auswahl-in-Tabelle-(Likert))
 * [Unterformulare](Unterformulare)
 * [Ein- und Ausblenden von Formularteilen](Ein--und-Ausblenden-von-Formularteilen)
+* [Schalter zur Navigation](Schalter-zur-Navigation)
+
+### Antwortdaten
