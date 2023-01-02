@@ -13,7 +13,7 @@
 ### Antwortdaten
 
 * [Struktur der Antwortdaten](IQB-Standardformat-für-Antworten)
-* Nicht ereicht?
+* [Was sind Pflichtfelder?](Pflichtfeld---was-bedeutet-das%3F)
 
 ### Praktische Hinweise
 
