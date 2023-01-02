@@ -16,9 +16,25 @@ untereinander dargestellt und es kann nur eine Option ausgewählt werden. Bei
 |  | 4. Liste der Optionen, jeweils getrennt durch `##`|*keine*|
 |  | Achtung: Als Wert der Variablen wird die Position der gewählten Option gespeichert, beginnend mit `1`.||
 
+#### Gruppe von Ankreuzkästchen
+Manchmal möchte man mehrere Ankreuzkästchen mit einer gemeinsamen Instruktion zusammenfassen. Links wird dann diese Aufforderung bzw. Frage platziert, und rechts eine Liste von Ankreuzmöglichkeiten.
+
+| Schlüsselwort | Parameter | Standardwert |
+| :------------- | :------------- | :------------- |
+| `checkboxes-start`| 1. Text links als Aufforderung oder Frage ||
+| `checkbox`| Parameter identisch mit oben; es wird allerdings nur der erste Text verwendet ||
+| `checkboxes-end`| beendet den Block; ohne Parameter ||
+
+
 #### Beispiele
 ```
 checkbox::task162ahmfF::0::Sie fühlen sich beunruhigt
 multiple-choice::task3wtrtimeS::1::Ich fühle mich heute großartig::trifft gar nicht zu##trifft eher nicht zu##trifft eher zu##trifft voll zu
 drop-down::ta33S::1::Ich fühlte mich gestern großartig::##trifft gar nicht zu##trifft eher nicht zu##trifft eher zu##trifft voll zu
+checkboxes-start::Wann schauen Sie besonders gern aus dem Fenster?
+  checkbox::fenster01::Morgens
+  checkbox::fenster02::Mittags
+  checkbox::fenster03::Abends
+  checkbox::fenster04::Nachts
+checkboxes-end
 ```
