@@ -38,3 +38,9 @@ checkboxes-start::Wann schauen Sie besonders gern aus dem Fenster?
   checkbox::fenster04::Nachts
 checkboxes-end
 ```
+
+#### Antwortdaten
+
+In den Daten sind bei Checkboxen `true` oder `false` gespeichert. Wenn eine Checkbox noch nicht gezeigt wurde, dann ist ihr Status `NOT_REACHED`, aber der Wert ist schon `false`. Erst wenn sie gezeigt wurde, sollte der Wert verwendet werden (Status `DISPLAYED`). Und wenn der Status `VALUE_CHANGED` berichtet wird, hat die Testperson bewusst einen Wert geändert.
+
+Bei der Klappbox und der Gruppe von Radio-Buttons wird stets die Position der gewählten Option in die Antwortdaten geschrieben, beginnend mit `1`. Wenn eine Klappbox nicht als Pflichtfeld markiert ist, wird automatisch eine leere Option hinzugefügt, die dann den Antwortwert `1` erhält.
