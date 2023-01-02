@@ -6,12 +6,11 @@ Innerhalb des Blocks ist es möglich Ein- und Ausblendungen vorzunehmen (s. u.).
 
 | Schlüsselwort | Parameter | Standardwert |
 | :------------- | :------------- | :------------- |
-| `repeat-start` | 1. Name der Variablen, in die die Eingabe (Anzahl) gespeichert werden soll | *Angabe ist erforderlich*|
+| `repeat-start` | 1. ID des Blockes mit Unterformularen | *Angabe ist erforderlich*|
 |  | 2. Text vor dem Eingabefeld (Eingabeaufforderung)|*kein Text*|
 |  | 3. Text für die Überschrift zu Beginn jeden Blockes (Blocknummer wird jeweils dynamisch dahinter gesetzt)|'Block'|
 |  | 4. Maximalwert für die Anzahl der Blöcke|10|
 | `repeat-end` | *keine* ||
-
 
 #### Beispiel
 ```
@@ -22,3 +21,7 @@ repeat-start::examineecount::Wie viele Prüflinge gibt es?::Angaben zu Prüfling
     input-number::task3::1::Teilaufgabe 3::::0::10
 repeat-end
 ```
+
+#### Antwortdaten
+
+Für ein Unterformular gibt es eine Variable, die die von der Testperson eingegebene Anzahl der Unterformulare enthält. Die ID dieser Variable entspricht der ID des Blockes mit den Unterformularen.
