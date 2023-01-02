@@ -43,4 +43,4 @@ Mittlerweile sind weitere Formularelemente und Funktionen hinzugekommen: Unterfo
 
 ## Arbeitsweise
 
-Der Verona Player Abi kann nicht ohne eine Webanwendung verwendet werden, die die [Verona-Schnittstelle](https://verona-interfaces.github.io/) unterstützt, beispielsweise das [IQB-Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2-Testcenter). Wie jeweils die Definition des Formulars in dieses System gebracht wird, muss man dort nachlesen. Man kann den Player oder Definitionen auch getrennt davon ausprobieren: Bitte [hier] nachlesen!
+Der Verona Player Abi kann nicht ohne eine Webanwendung verwendet werden, die die [Verona-Schnittstelle](https://verona-interfaces.github.io/) unterstützt, beispielsweise das [IQB-Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2-Testcenter). Wie jeweils die Definition des Formulars in dieses System gebracht wird, muss man dort nachlesen. Man kann den Player oder Definitionen auch getrennt davon ausprobieren: Bitte [hier](Ausprobieren-von-Definitionen) nachlesen!
