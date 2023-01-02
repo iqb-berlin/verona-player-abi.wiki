@@ -18,3 +18,7 @@ likert-start::sehr hilfreich##eher hilfreich##teilweise hilfreich##eher nicht hi
     likert::task2useE::Abschnitt 5: Speichern/Beenden
 likert-end
 ```
+
+#### Antwortdaten
+
+Es wird für jede Zeile und damit Variable die Spalte der gewählten Option in die Antwortdaten geschrieben, beginnend mit `1`.
