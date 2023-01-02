@@ -18,5 +18,5 @@
 ### Praktische Hinweise
 
 * [Arbeiten mit Unterformularen](Arbeiten-mit-Unterformularen)
-* Ausprobieren von Definitionen
-* Erforderliche Eingaben
+* [Ausprobieren von Definitionen](Ausprobieren-von-Definitionen)
+
