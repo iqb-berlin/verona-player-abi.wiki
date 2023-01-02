@@ -35,6 +35,12 @@ if-start::nutzung_eat::1
 [...]
 ```
 
-## Erzeugen von Formularen aus einfachen Scripten
+## Formulare über einfache Scripte
 
-Oben sehen Sie ein Beispiel für ein Formular und darunter ist das Script dargestellt, das zu diesem Formular geführt hat. Ziel bei der Entwicklung war es zunächst, pro Zeile ein Element zu definieren. Denn diese Definitionen wurden nicht manuell eingegeben, sondern 
+Oben sehen Sie ein Beispiel für ein Formular und darunter ist das Script dargestellt, das zu diesem Formular geführt hat. Ziel bei der Entwicklung war es zunächst, pro Zeile ein Element zu definieren. Denn diese Definitionen wurden nicht manuell eingegeben, sondern über eine Excel-Tabelle erzeugt. Nur so ließ sich die hohe Anzahl von Fragen und deren Rotation für verschiedene Zielgruppen bewältigen.
+
+Mittlerweile sind weitere Formularelemente und Funktionen hinzugekommen: Unterformulare, Likert-Tabellen, Html, bedingtes Ein-/Ausblenden. Eine Liste der Elemente finden Sie rechts in dem Kasten. Das Prinzip ist stets, sehr komprimiert die Parameter zu übergeben.
+
+## Arbeitsweise
+
+Der Verona Player Abi kann nicht ohne eine Webanwendung verwendet werden, die die [Verona-Schnittstelle](https://verona-interfaces.github.io/) unterstützt, beispielsweise das [IQB-Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2-Testcenter). Wie jeweils die Definition des Formulars in dieses System gebracht wird, muss man dort nachlesen. Man kann den Player oder Definitionen auch getrennt davon ausprobieren: Bitte [hier] nachlesen!
