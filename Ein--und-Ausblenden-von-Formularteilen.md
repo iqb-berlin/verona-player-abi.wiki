@@ -9,3 +9,6 @@ der Wert **nicht** mit dem Sollwert übereinstimmt.
 |  | 2. Wert|
 | `if-else` | *keine*|
 | `if-end` | *keine*|
+
+### Unterformulare
+Wenn sich der Block in einem Unterformular befindet, wird die Variable zur Prüfung der Bedingung zunächst in diesem Unterformular gesucht. Danach wird in dem darüberliegenden Unterformular gesucht usw. Es ist nicht möglich, auf Variablenwerte eines anderen Unterformulars derselben Ebene bzw. außerhalb des genannten Pfades zuzugreifen.
